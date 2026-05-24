@@ -1,0 +1,161 @@
+
+/* Seluruh halaman */
+body {
+    font-family: Times New Roman, sans-serif;
+    background-color: #dce8f5;
+    margin: 40px;
+    color: #1c2e40;
+}
+
+/* Judul utama CV */
+header h1 {
+    color: blue;
+    text-align: center;
+}
+
+/* Semua judul section */
+h2 {
+    color: #1565c0;
+    margin-bottom: 10px;
+}
+
+/* Garis pemisah */
+hr {
+    border: 1px solid #aaa;
+    margin: 20px 0;
+}
+
+/* Section biodata, tentang saya, pendidikan */
+section {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* Foto */
+img {
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 2px solid #1a3a6b;
+}
+
+/* List biodata */
+li {
+    list-style: none;
+    margin: 6px 0;
+    font-size: 15px;
+}
+
+/* Paragraf tentang saya */
+section p {
+    font-style: italic !important;
+    line-height: 1.5;
+    margin-bottom: 6px;
+}
+
+/* Tabel riwayat pendidikan */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    background-color: #1a3a6b;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+    background-color: #f0f4f8;
+}
+
+/* Kotak motto */
+.motto {
+    clear : both;
+    border: 2px solid #aaa;
+    text-align: center;
+    padding: 10px;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* Link navigasi */
+nav a {
+    display: block;      
+    text-align: center;  
+    color: #1a3a6b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover {
+    display: block;      
+    text-align: center;
+    text-decoration: underline;
+    color: blue;
+}
+
+/* FORM (krisar.html)*/
+
+/* Kotak form */
+form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    max-width: 500px;
+    margin : 20px auto;
+}
+
+/* Label */
+label {
+    font-weight: bold;
+    color: #1a3a6b;
+}
+
+/* Input teks dan email */
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Textarea kritik dan saran */
+textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Tombol submit */
+button {
+    background-color: #1a3a6b;
+    color: white;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: blue;
+}
